@@ -1,0 +1,16 @@
+{
+  "name": "angular-2026-2027-slides",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Introduction à Angular, NodeJS, Express, MongoDB, Cloud (2026-2027) - Slidev presentation",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "build:gh-pages": "slidev build --out docs --base ./",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.20.1",
+    "@slidev/theme-default": "^0.25.0"
+  }
+}

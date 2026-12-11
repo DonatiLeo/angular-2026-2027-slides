@@ -1,0 +1,135 @@
+:root {
+  --slidev-theme-primary: #009688;
+  --slidev-theme-background: #212121;
+  --pptx-bg: #212121;
+  --pptx-surface: #303030;
+  --pptx-text: #ffffff;
+  --pptx-muted: #adadad;
+  --pptx-teal: #009688;
+  --pptx-cyan: #4dd0e1;
+  --pptx-amber: #ffab40;
+}
+
+html.dark,
+.dark,
+.slidev-layout {
+  background-color: #212121 !important;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.slidev-layout {
+  padding: 2rem 2.75rem;
+}
+
+.slidev-layout.cover,
+.slidev-layout.section {
+  background-color: #212121 !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.slidev-layout.cover h1 {
+  font-size: 2.35rem;
+  line-height: 1.2;
+  color: #ffffff;
+  border-left: 6px solid #009688;
+  padding-left: 1rem;
+}
+
+.slidev-layout.section h1 {
+  font-size: 2.15rem;
+  line-height: 1.25;
+  color: #ffffff;
+  border-left: 6px solid #009688;
+  padding-left: 1rem;
+}
+
+.slidev-layout h1 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+
+.slidev-layout h2 {
+  font-size: 1.25rem;
+  color: #4dd0e1;
+  margin-bottom: 0.5rem;
+}
+
+.slidev-layout p,
+.slidev-layout li {
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: #eeeeee;
+}
+
+.slidev-layout ul,
+.slidev-layout ol {
+  margin-top: 0.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.slidev-layout a {
+  color: #4dd0e1;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.slidev-layout code {
+  font-family: 'Courier New', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.slidev-layout :not(pre) > code {
+  background-color: #303030;
+  color: #ffab40;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.slidev-layout pre.shiki,
+.slidev-layout .slidev-code {
+  background-color: #181818 !important;
+  border: 1px solid #303030;
+  border-radius: 8px;
+  padding: 0.75rem 1rem !important;
+  font-size: 0.78rem !important;
+  line-height: 1.38 !important;
+  max-height: 360px;
+  overflow: auto;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.slidev-layout img {
+  max-height: 360px;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 6px;
+  margin: 0.35rem auto;
+  display: block;
+}
+
+.slide-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.slide-images-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide-images-row img {
+  max-height: 330px;
+  max-width: 48%;
+}
