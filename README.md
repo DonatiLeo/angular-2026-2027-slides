@@ -46,19 +46,26 @@ By default, Slidev serves the presentation at **http://localhost:3030/**.
 - `O`: Toggle slide overview grid
 - `P`: Open Presenter Mode (with Markdown notes)
 
-## Build & Deploy to GitHub Pages
+## GitHub Pages Deployment
 
-The static site is already built into the `docs/` directory for GitHub Pages.
+- **Repository**: https://github.com/DonatiLeo/angular-2026-2027-slides
+- **Live Slides**: https://donatileo.github.io/angular-2026-2027-slides/
 
-To rebuild `docs/` after editing `slides.md`:
+### How It Is Configured
+
+- GitHub Pages is configured to deploy from branch **`main`** and folder **`/docs`**.
+- `npm run build:gh-pages` runs `slidev build --out docs --base ./` to generate the static bundle into `docs/`.
+- `docs/.nojekyll` is included so GitHub Pages serves all bundled assets without Jekyll processing.
+
+### Updating & Redeploying
+
+After editing `slides.md` or `style.css`:
 
 ```bash
 npm run build:gh-pages
+git add docs slides.md style.css
+git commit -m "Update slides"
+git push
 ```
 
-To publish on GitHub Pages:
-
-1. Push this repository to GitHub.
-2. Open **Settings → Pages** in your GitHub repository.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose your branch (e.g. `main`) and set the folder to **`/docs`**, then click **Save**.
+GitHub Pages will automatically republish `https://donatileo.github.io/angular-2026-2027-slides/` a minute or two after pushing to `main`.
